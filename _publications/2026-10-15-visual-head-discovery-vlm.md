@@ -6,7 +6,7 @@ permalink: /publication/2026-visual-head-discovery
 date: 2026-10-15
 venue: "arXiv preprint"
 paperurl: "https://arxiv.org/abs/2610.13111"
-projecturl: "https://mak-ta-reque.github.io/headfinder/"
+projecturl: "https://mak-ta-reque.github.io/headfinder-page/"
 codeurl: "https://github.com/Mak-Ta-Reque/headfinder"
 authors: "Abdul Kadir and Daniel Sonntag"
 citation: 'Md Abdul Kadir and Daniel Sonntag. (2026). "What Do Visual-Head Discovery Scores Actually Find? Attention Source, Necessity, and Random-Control Pitfalls in Vision-Language Models." arXiv:2610.13111.'
@@ -22,4 +22,4 @@ Across LVLMs, a medical LVLM, diffusion transformers, SAM 3, and robotics VLAs, 
 - **SAM 3:** the top-3 heads alone give a COCO Dice of 0.894.
 - **SmolVLA:** knocking out action-expert cross-attention heads is 18.7× more damaging than random.
 
-[arXiv:2610.13111](https://arxiv.org/abs/2610.13111) · [Project page](https://mak-ta-reque.github.io/headfinder/) · [Code](https://github.com/Mak-Ta-Reque/headfinder) · [Poster (PDF)](https://mak-ta-reque.github.io/headfinder/assets/headfinder_poster.pdf) · `pip install headfinder`
+[arXiv:2610.13111](https://arxiv.org/abs/2610.13111) · [Project page](https://mak-ta-reque.github.io/headfinder-page/) · [Code](https://github.com/Mak-Ta-Reque/headfinder) · [Poster (PDF)](https://mak-ta-reque.github.io/headfinder-page/assets/headfinder_poster.pdf) · `pip install headfinder`

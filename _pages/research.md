@@ -52,7 +52,7 @@ author_profile: true
 
 <div class="card-grid card-grid--2">
   <a class="card card--link" href="https://github.com/Mak-Ta-Reque/TGCL-LVLM"><h3>TGCL-LVLM</h3><p>Concept learning for vision–language models.</p></a>
-  <a class="card card--link" href="https://mak-ta-reque.github.io/headfinder/"><h3>headfinder</h3><p>Model-agnostic discovery and causal validation of visual attention heads. <code>pip install headfinder</code></p></a>
+  <a class="card card--link" href="https://mak-ta-reque.github.io/headfinder-page/"><h3>headfinder</h3><p>Model-agnostic discovery and causal validation of visual attention heads. <code>pip install headfinder</code></p></a>
   <a class="card card--link" href="https://github.com/Mak-Ta-Reque/flashbn_rebn"><h3>FlashBN / ReBN</h3><p>Backdoor defenses via Batch Normalization, with released models.</p></a>
 </div>
 
