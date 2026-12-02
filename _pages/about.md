@@ -66,7 +66,7 @@ redirect_from:
     <a class="pub-title" href="/publication/2026-visual-head-discovery">What Do Visual-Head Discovery Scores Actually Find?</a>
     <div class="pub-authors"><strong>Abdul Kadir</strong>, Daniel Sonntag</div>
     <div class="pub-venue"><em>arXiv 2026</em></div>
-    <div class="pub-links"><a href="https://arxiv.org/abs/2610.13111">Paper</a></div>
+    <div class="pub-links"><a href="https://arxiv.org/abs/2610.13111">Paper</a> <a href="https://mak-ta-reque.github.io/headfinder/">Project</a> <a href="https://github.com/Mak-Ta-Reque/headfinder">Code</a></div>
   </li>
   <li class="pub-item">
     <a class="pub-title" href="/publication/2025-auditcopilot">AuditCopilot: Leveraging LLMs for Fraud Detection in Double-Entry Bookkeeping</a>
