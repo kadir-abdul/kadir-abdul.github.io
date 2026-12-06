@@ -15,6 +15,7 @@ author_profile: true
     <ul>
       <li><strong>Concept discovery without dense labels.</strong> Text-guided concept learning extracts sparse, faithful concept vectors from patch-level activations. <a href="/publication/2026-tgcl">NeurIPS 2026 Spotlight</a></li>
       <li><strong>Auditing interpretability tools.</strong> What "visual head" discovery scores really measure, and where random controls mislead. <a href="/publication/2026-visual-head-discovery">arXiv 2026</a></li>
+      <li><strong>Steering vs. blocking heads.</strong> Which selected heads actually steer or block an image region, tested against hundreds of random head groups. <a href="https://mak-ta-reque.github.io/vis-routing-page/">Heads That Steer or Block</a></li>
       <li><strong>Localising knowledge in LLMs.</strong> A handful of causally validated attention heads explain how LLMs retrieve network facts; single neurons do not. <a href="/publication/2026-llm-network-retrieval-heads">arXiv 2026</a></li>
       <li><strong>Beyond saliency maps.</strong> Unsupervised concept graphs that explain predictions as structured reasoning. <a href="/publication/2026-beyond-heatmaps">IJCAI-ECAI XAI 2026</a></li>
     </ul>
@@ -34,7 +35,9 @@ author_profile: true
     <p>Using mechanistic interpretability to locate the internal circuits behind failure modes in LLMs and LVLMs, and to correct them with targeted interventions rather than retraining.</p>
     <ul>
       <li><strong>Hallucination.</strong> Training-free mitigators remove some hallucinations but introduce new ones. <em>Fix One, Add One: Gated Rollback</em> (in preparation) uses an attention-based detector to rewind generation and apply mitigation only when needed.</li>
-      <li><strong>Sycophancy.</strong> Identifying the mechanisms that make models defer to a user's stated beliefs over the truth, and steering them back toward faithful answers.</li>
+      <li><strong>Hallucination heads.</strong> A tiny set of visual attention heads drives "Yes" answers about absent objects; masking them reduces hallucination across 17 VLMs. <a href="https://mak-ta-reque.github.io/halhead-page/">Hallucination-HeadFinder</a></li>
+      <li><strong>Visual evidence.</strong> How much of an object a VLM must see before it stops hallucinating it. <a href="https://mak-ta-reque.github.io/spacial-haluciantion-/">CropGround</a></li>
+      <li><strong>Sycophancy.</strong> Identifying the mechanisms that make models defer to a user's stated beliefs over the truth, and steering them back toward faithful answers. Conflict-gated pressure masking defends against it without training. <a href="https://mak-ta-reque.github.io/antisyco-page/">CGPM</a></li>
     </ul>
   </div>
   <div class="card">

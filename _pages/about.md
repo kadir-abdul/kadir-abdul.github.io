@@ -25,6 +25,31 @@ redirect_from:
   </div>
 </div>
 
+## Current work
+
+<div class="card-grid card-grid--2">
+  <a class="card card--link" href="https://mak-ta-reque.github.io/antisyco-page/">
+    <span class="card__num">Sycophancy · Under review</span>
+    <h3>Listen Only When the User Is Right</h3>
+    <p>Conflict-Gated Pressure Masking (CGPM): a training-free defence that masks user pressure only when it flips a confident answer, cutting mean sycophancy from 56.7% to 29.2%.</p>
+  </a>
+  <a class="card card--link" href="https://mak-ta-reque.github.io/halhead-page/">
+    <span class="card__num">Hallucination · Under review</span>
+    <h3>Hallucination-HeadFinder</h3>
+    <p>Finds the tiny visual circuit behind VLM object hallucinations; masking under 3% of heads substantially reduces hallucination across 17 models at ~1.0× inference cost.</p>
+  </a>
+  <a class="card card--link" href="https://mak-ta-reque.github.io/spacial-haluciantion-/">
+    <span class="card__num">Hallucination · Benchmark</span>
+    <h3>CropGround</h3>
+    <p>How much of an object must a VLM see before it stops hallucinating? Models report objects from 2.5–19% visibility but need 26–88% for reliable recall.</p>
+  </a>
+  <a class="card card--link" href="https://mak-ta-reque.github.io/vis-routing-page/">
+    <span class="card__num">Interpretability</span>
+    <h3>Heads That Steer or Block</h3>
+    <p>Tests 12 head-selection methods against hundreds of random head groups: reading position and push strength largely decide whether chosen heads steer or block a region.</p>
+  </a>
+</div>
+
 ## News
 
 <ul class="timeline">
