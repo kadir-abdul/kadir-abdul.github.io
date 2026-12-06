@@ -43,6 +43,11 @@ redirect_from:
     <h3>CropGround</h3>
     <p>How much of an object must a VLM see before it stops hallucinating? Models report objects from 2.5–19% visibility but need 26–88% for reliable recall.</p>
   </a>
+  <a class="card card--link" href="https://mak-ta-reque.github.io/headfinder-page/">
+    <span class="card__num">Interpretability · arXiv 2026</span>
+    <h3>headfinder</h3>
+    <p>Explains vision–language models by finding the attention heads that look at the image and testing them causally against random controls, across LVLMs, medical LVLMs, diffusion transformers, SAM 3 and robotics VLAs.</p>
+  </a>
   <a class="card card--link" href="https://mak-ta-reque.github.io/vis-routing-page/">
     <span class="card__num">Interpretability</span>
     <h3>Heads That Steer or Block</h3>
